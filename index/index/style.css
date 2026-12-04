@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #24282b;
+  background: #f4f4f4;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* -ENCABEZADO -*/
+.encabezado {
+  background: #24282b;
+  height: 105px;               /* 100 px de alto + 5 px de borde */
+  border-bottom: 5px solid #1293d4;
+}
+
+.encabezado .contenedor {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #1293d4;
+}
+
+.menu {
+  display: flex;
+  gap: 40px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+
+.menu a.activo {
+  color: #1293d4;
+  font-weight: bold;
+}
+
+.portada {
+  height: 400px;
+  background:
+    linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)),
+    url("images/cabecera.jpg") center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.portada h1 {
+  font-size: 55px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.portada p {
+  font-size: 20px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* - BOLETÍN - */
+.boletin {
+  background: #24282b;
+  padding: 25px 0;
+}
+
+.boletin .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boletin h2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.form-boletin {
+  display: flex;
+  gap: 6px;
+}
+
+.form-boletin input {
+  width: 260px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.form-boletin button {
+  height: 38px;
+  padding: 0 20px;
+  border: none;
+  background: #e8491d;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* - COLUMNAS - */
+.columnas {
+  padding: 30px 0 45px;
+}
+
+.columnas .contenedor {
+  display: flex;
+  gap: 40px;
+}
+
+.columna {
+  flex: 1;
+  text-align: center;
+}
+
+.columna img {
+  display: block;
+  width: 90px;
+  margin: 0 auto 20px;
+}
+
+.columna h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+/* - PIE DE PÁGINA - */
+.pie {
+  background: #1293d4;
+  padding: 32px 0;
+  text-align: center;
+}
+
+.pie p {
+  font-size: 15px;
+  color: #ffffff;
+}
+
+
+
