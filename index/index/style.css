@@ -164,5 +164,59 @@ body {
   color: #ffffff;
 }
 
+/* - PÁGINAS INTERNAS - */
+.principal {
+  padding: 20px 0 30px;
+}
 
+.principal .contenedor {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;  
+}
+
+.contenido {
+  flex: 1;                   
+}
+
+.contenido h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+/* - NOSOTROS - */
+.intro {
+  margin-bottom: 15px;
+}
+
+.panel-destacado {
+  background: #35424a;
+  color: #ffffff;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.contenido img {
+  display: block;
+  width: 100%;
+}
+
+/* - BARRA LATERAL - */
+.barra-lateral {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+.panel {
+  background: #35424a;
+  color: #ffffff;
+  padding: 30px 15px;
+}
+
+.panel h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
 
